@@ -1,0 +1,2536 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="sunlit-linen" data-pattern="on">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Montalban Pulse — Rodriguez, Rizal Community Guide</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Fraunces, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            bg: 'var(--bg)',
+            surface: 'var(--surface)',
+            elevated: 'var(--surface-elevated)',
+            ink: 'var(--text)',
+            muted: 'var(--text-muted)',
+            accent: 'var(--accent)',
+            accentSoft: 'var(--accent-soft)',
+            secondary: 'var(--secondary)',
+            hairline: 'var(--border)',
+            badgeBg: 'var(--badge-bg)',
+            badgeText: 'var(--badge-text)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ==========================================================================
+       1. Semantic High-Contrast Theme Tokens (6 Curated Presets)
+       ========================================================================== */
+    :root,
+    [data-theme="sunlit-linen"] {
+      --bg: #FBF9F5;
+      --surface: #FFFFFF;
+      --surface-elevated: #F4F0E8;
+      --text: #14231D;
+      --text-muted: #57665F;
+      --text-on-accent: #FFFFFF;
+      --accent: #D95D39;
+      --accent-soft: #FDF0EC;
+      --secondary: #2E6F5E;
+      --border: #E6E0D4;
+      --badge-bg: #F2ECE1;
+      --badge-text: #14231D;
+      --pattern-color: rgba(20, 35, 29, 0.055);
+      --pattern-image: radial-gradient(var(--pattern-color) 1.15px, transparent 1.15px);
+      --pattern-size: 20px 20px;
+      --shadow-card: 0 12px 28px -10px rgba(20, 35, 29, 0.10), 0 4px 10px -4px rgba(217, 93, 57, 0.08);
+      color-scheme: light;
+    }
+
+    [data-theme="sierra-sage"] {
+      --bg: #F2F6F4;
+      --surface: #FFFFFF;
+      --surface-elevated: #E8EFEA;
+      --text: #10241E;
+      --text-muted: #4F635C;
+      --text-on-accent: #FFFFFF;
+      --accent: #1F7A5C;
+      --accent-soft: #E6F4EE;
+      --secondary: #C86D51;
+      --border: #D6E2DC;
+      --badge-bg: #E4EDE8;
+      --badge-text: #10241E;
+      --pattern-color: rgba(31, 122, 92, 0.075);
+      --pattern-image:
+        repeating-linear-gradient(30deg, var(--pattern-color) 0px, var(--pattern-color) 1px, transparent 1px, transparent 18px),
+        repeating-linear-gradient(-30deg, var(--pattern-color) 0px, var(--pattern-color) 1px, transparent 1px, transparent 18px);
+      --pattern-size: 36px 36px;
+      --shadow-card: 0 12px 28px -10px rgba(16, 36, 30, 0.11), 0 4px 10px -4px rgba(31, 122, 92, 0.09);
+      color-scheme: light;
+    }
+
+    [data-theme="wawa-dusk"] {
+      --bg: #121716;
+      --surface: #1B2421;
+      --surface-elevated: #232E2B;
+      --text: #F4F0E8;
+      --text-muted: #A7B3AE;
+      --text-on-accent: #FFFFFF;
+      --accent: #E86A44;
+      --accent-soft: rgba(232, 106, 68, 0.16);
+      --secondary: #4DB696;
+      --border: #2D3935;
+      --badge-bg: #232E2B;
+      --badge-text: #F4F0E8;
+      --pattern-color: rgba(244, 240, 232, 0.045);
+      --pattern-image:
+        linear-gradient(to right, var(--pattern-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--pattern-color) 1px, transparent 1px);
+      --pattern-size: 24px 24px;
+      --shadow-card: 0 14px 30px -10px rgba(0, 0, 0, 0.45), 0 4px 12px -4px rgba(232, 106, 68, 0.14);
+      color-scheme: dark;
+    }
+
+    [data-theme="riverstone-minimal"] {
+      --bg: #F5F6F8;
+      --surface: #FFFFFF;
+      --surface-elevated: #ECEEF2;
+      --text: #181A1F;
+      --text-muted: #585E6C;
+      --text-on-accent: #FFFFFF;
+      --accent: #2B59C3;
+      --accent-soft: #EBF0FC;
+      --secondary: #D98A2B;
+      --border: #DCE0E8;
+      --badge-bg: #EAEDF3;
+      --badge-text: #181A1F;
+      --pattern-color: rgba(43, 89, 195, 0.055);
+      --pattern-image: repeating-linear-gradient(45deg, var(--pattern-color) 0, var(--pattern-color) 1px, transparent 1px, transparent 14px);
+      --pattern-size: 20px 20px;
+      --shadow-card: 0 12px 28px -10px rgba(24, 26, 31, 0.10), 0 4px 10px -4px rgba(43, 89, 195, 0.08);
+      color-scheme: light;
+    }
+
+    [data-theme="midnight-ridge"] {
+      --bg: #0F141C;
+      --surface: #171F2B;
+      --surface-elevated: #1F2A3A;
+      --text: #F5F7FA;
+      --text-muted: #9AA6B8;
+      --text-on-accent: #0F141C;
+      --accent: #38BDF8;
+      --accent-soft: rgba(56, 189, 248, 0.15);
+      --secondary: #F59E0B;
+      --border: #283548;
+      --badge-bg: #1E293B;
+      --badge-text: #F5F7FA;
+      --pattern-color: rgba(148, 163, 184, 0.085);
+      --pattern-image: radial-gradient(var(--pattern-color) 1.1px, transparent 1.1px);
+      --pattern-size: 18px 18px;
+      --shadow-card: 0 14px 30px -10px rgba(0, 0, 0, 0.5), 0 4px 12px -4px rgba(56, 189, 248, 0.14);
+      color-scheme: dark;
+    }
+
+    [data-theme="caramel-espresso"] {
+      --bg: #F7F2EC;
+      --surface: #FFFDF9;
+      --surface-elevated: #EFE7DC;
+      --text: #231914;
+      --text-muted: #66544A;
+      --text-on-accent: #FFFFFF;
+      --accent: #B45309;
+      --accent-soft: #FEF3C7;
+      --secondary: #4D6A53;
+      --border: #E2D7C8;
+      --badge-bg: #EDE3D5;
+      --badge-text: #231914;
+      --pattern-color: rgba(180, 83, 9, 0.055);
+      --pattern-image:
+        repeating-linear-gradient(0deg, var(--pattern-color) 0px, var(--pattern-color) 1px, transparent 1px, transparent 12px),
+        repeating-linear-gradient(90deg, var(--pattern-color) 0px, var(--pattern-color) 1px, transparent 1px, transparent 12px);
+      --pattern-size: 24px 24px;
+      --shadow-card: 0 12px 28px -10px rgba(35, 25, 20, 0.11), 0 4px 10px -4px rgba(180, 83, 9, 0.09);
+      color-scheme: light;
+    }
+
+    /* Smooth Color, Fill & Highlight Transitions Across Theme Changes & Controls */
+    :root,
+    body,
+    .smooth-surface,
+    .smooth-btn {
+      transition:
+        background-color 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+        color 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+        border-color 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+        box-shadow 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .smooth-btn svg {
+      transition:
+        color 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+        fill 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Subtle Background Pattern Layer */
+    .bg-pattern-layer {
+      background-color: var(--bg);
+      background-image: var(--pattern-image);
+      background-size: var(--pattern-size);
+      transition: background-color 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    [data-pattern="off"] .bg-pattern-layer {
+      background-image: none;
+    }
+
+    .text-on-accent {
+      color: var(--text-on-accent);
+    }
+
+    /* ==========================================================================
+       2. Animations & Micro-Interactions (No Layout-Shifting Property Animations)
+       ========================================================================== */
+    :root {
+      --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    /* Staggered Wave Card Entrance */
+    @keyframes fadeSlideUp {
+      0% {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card-wave-enter {
+      opacity: 0;
+      animation: fadeSlideUp 0.46s var(--ease-expo) forwards;
+    }
+
+    /* Smooth Card Removal Exit */
+    .card-removing {
+      opacity: 0 !important;
+      transform: scale(0.94) !important;
+      pointer-events: none;
+      transition: opacity 0.26s ease, transform 0.28s var(--ease-expo) !important;
+    }
+
+    /* Cute Bookmark Squash, Stretch & Tilt Bounce */
+    @keyframes bookmarkSquashBounce {
+      0% { transform: scale(1) rotate(0deg); }
+      25% { transform: scale(0.82) rotate(0deg); }
+      62% { transform: scale(1.32) rotate(-8deg); }
+      85% { transform: scale(0.95) rotate(3deg); }
+      100% { transform: scale(1) rotate(0deg); }
+    }
+
+    .bookmark-cute-animate .bookmark-ribbon-svg {
+      animation: bookmarkSquashBounce 0.46s var(--ease-spring);
+    }
+
+    /* Floating Sparkle / Heart Burst Particles */
+    @keyframes sparklePop {
+      0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.3) rotate(0deg);
+      }
+      35% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+        transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(1.15) rotate(45deg);
+      }
+    }
+
+    .sparkle-dot {
+      position: fixed;
+      pointer-events: none;
+      z-index: 60;
+      font-size: 11px;
+      line-height: 1;
+      animation: sparklePop 0.65s var(--ease-expo) forwards;
+    }
+
+    /* Tactile Press Compression */
+    .tactile-press:active {
+      transform: scale(0.97);
+    }
+
+    /* Fluid Card Hover Elevation & SVG Micro-Motion */
+    .directory-card {
+      transition:
+        transform 0.3s var(--ease-expo),
+        border-color 0.3s var(--ease-expo),
+        box-shadow 0.3s var(--ease-expo),
+        background-color 0.32s var(--ease-expo);
+    }
+
+    .directory-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: var(--shadow-card);
+    }
+
+    .directory-card .card-svg {
+      transition: transform 0.34s var(--ease-spring);
+    }
+
+    .directory-card:hover .card-svg {
+      transform: scale(1.08) rotate(-3deg);
+    }
+
+    /* Pulsing Emerald Live Beacon */
+    @keyframes pulseRing {
+      0% {
+        transform: scale(0.95);
+        opacity: 0.85;
+      }
+      70% {
+        transform: scale(2.15);
+        opacity: 0;
+      }
+      100% {
+        transform: scale(2.15);
+        opacity: 0;
+      }
+    }
+
+    .live-beacon::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: #10B981;
+      animation: pulseRing 2.1s infinite ease-out;
+    }
+
+    /* Animated Toggle Switch Thumb */
+    .switch-track {
+      transition: background-color 0.32s var(--ease-expo);
+    }
+
+    .switch-thumb {
+      transition: transform 0.32s var(--ease-spring);
+    }
+
+    /* Modal & Drawer Transitions */
+    .overlay-backdrop {
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .overlay-backdrop.is-open {
+      opacity: 1;
+    }
+
+    .modal-panel {
+      opacity: 0;
+      transform: scale(0.96) translateY(12px);
+      transition: opacity 0.28s var(--ease-expo), transform 0.32s var(--ease-spring), background-color 0.32s var(--ease-expo);
+    }
+
+    .overlay-backdrop.is-open .modal-panel {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+
+    .drawer-sheet {
+      transform: translateX(-100%);
+      transition: transform 0.34s var(--ease-expo), background-color 0.32s var(--ease-expo);
+    }
+
+    .overlay-backdrop.is-open .drawer-sheet {
+      transform: translateX(0);
+    }
+
+    /* Toast Notification Transition */
+    .toast-pill {
+      opacity: 0;
+      transform: translateY(14px) scale(0.96);
+      transition: opacity 0.26s var(--ease-expo), transform 0.32s var(--ease-spring);
+    }
+
+    .toast-pill.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Reduced Motion Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .card-wave-enter {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .sparkle-dot {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-pattern-layer text-ink font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- ========================================================================
+       MOBILE TOP BAR (Shown below lg breakpoint)
+       ======================================================================== -->
+  <header class="lg:hidden sticky top-0 z-30 bg-bg/90 backdrop-blur-md border-b border-hairline px-4 h-16 flex items-center justify-between gap-3">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <button
+        id="mobileDrawerOpenBtn"
+        type="button"
+        aria-label="Open discovery filters"
+        class="smooth-btn tactile-press p-2.5 rounded-xl border border-hairline bg-surface text-ink hover:border-accent"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" d="M4 6h16M4 12h12M4 18h16" />
+        </svg>
+      </button>
+
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-8 h-8 rounded-xl bg-accent text-on-accent flex items-center justify-center font-serif font-bold text-base shrink-0">
+          M
+        </div>
+        <div class="truncate">
+          <div class="flex items-center gap-1.5">
+            <span class="font-serif font-bold text-base tracking-tight text-ink leading-none truncate">Montalban Pulse</span>
+            <span class="relative flex h-2 w-2 live-beacon shrink-0">
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+            </span>
+          </div>
+          <span class="text-[11px] text-muted block mt-0.5 truncate">Rodriguez, Rizal Community Guide</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex items-center gap-2 shrink-0">
+      <button
+        id="mobileHeaderSettingsBtn"
+        type="button"
+        aria-label="Settings and themes"
+        class="smooth-btn tactile-press p-2 rounded-xl border border-hairline bg-surface text-ink hover:border-accent"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+          <circle cx="12" cy="12" r="3" />
+        </svg>
+      </button>
+      <button
+        id="mobileHeaderSubmitBtn"
+        type="button"
+        class="smooth-btn tactile-press px-3 py-2 rounded-xl bg-accent text-on-accent text-xs font-semibold hover:opacity-90"
+      >
+        + Submit
+      </button>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       MOBILE SLIDE-OVER DRAWER
+       ======================================================================== -->
+  <div id="mobileDrawerOverlay" class="overlay-backdrop fixed inset-0 z-40 hidden bg-black/45 backdrop-blur-[2px] lg:hidden">
+    <aside class="drawer-sheet w-[290px] max-w-[85vw] h-full bg-bg border-r border-hairline p-5 overflow-y-auto flex flex-col justify-between gap-6">
+      <div id="mobileRailContent" class="space-y-5"></div>
+      <button
+        id="mobileDrawerCloseBtn"
+        type="button"
+        class="smooth-btn tactile-press w-full py-2.5 rounded-xl border border-hairline bg-surface text-xs font-semibold text-ink hover:border-accent"
+      >
+        Done Filtering
+      </button>
+    </aside>
+  </div>
+
+  <!-- ========================================================================
+       TWO-COLUMN WORKSPACE: 280px Sticky Discovery Rail + Main Content Canvas
+       ======================================================================== -->
+  <div class="flex-1 max-w-[1440px] w-full mx-auto flex">
+
+    <!-- LEFT STICKY DISCOVERY RAIL (280px wide on Desktop) -->
+    <aside class="hidden lg:block lg:w-[280px] shrink-0 border-r border-hairline bg-surface/65 backdrop-blur-xs">
+      <div id="desktopRailContent" class="sticky top-0 h-screen overflow-y-auto p-5 flex flex-col justify-between gap-5 no-scrollbar"></div>
+    </aside>
+
+    <!-- RIGHT MAIN CONTENT CANVAS -->
+    <main class="flex-1 min-w-0 px-4 sm:px-7 lg:px-10 py-7 sm:py-9 space-y-8">
+
+      <!-- 1. Top Greeting, Sort Dropdown & Barangay Filter Pills -->
+      <section aria-labelledby="heroGreetingHeading" class="space-y-5">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-1.5">
+            <div class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-secondary font-semibold">
+              <span>14°43'N 121°08'E</span>
+              <span class="text-hairline">•</span>
+              <span>Rodriguez (Montalban), Rizal</span>
+            </div>
+            <h1 id="heroGreetingHeading" class="font-serif text-2xl sm:text-3xl lg:text-[34px] font-bold tracking-tight text-ink leading-tight">
+              Discover what’s thriving around Rodriguez.
+            </h1>
+          </div>
+
+          <!-- Sort Dropdown (No Upvote Sorting) -->
+          <div class="flex items-center gap-2.5 shrink-0">
+            <label for="sortDropdown" class="text-xs font-medium text-muted hidden sm:inline">Sort by:</label>
+            <select
+              id="sortDropdown"
+              class="smooth-btn px-3.5 py-2.5 rounded-xl border border-hairline bg-surface focus:outline-none focus:ring-2 focus:ring-accent/30 focus:border-accent text-xs sm:text-sm font-medium text-ink cursor-pointer"
+            >
+              <option value="featured">Featured</option>
+              <option value="name_asc">Name (A–Z)</option>
+              <option value="barangay">Barangay</option>
+              <option value="saved_first">Saved First</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Horizontal Scrollable Barangay Filter Pills -->
+        <div class="smooth-surface bg-surface rounded-2xl border border-hairline p-3 flex items-center gap-2 overflow-x-auto no-scrollbar">
+          <span class="text-[11px] font-mono uppercase tracking-wider text-muted font-semibold pl-1.5 shrink-0">
+            Barangay:
+          </span>
+          <div id="barangayPillsRow" class="flex items-center gap-1.5"></div>
+        </div>
+      </section>
+
+      <!-- 2. Barangay Spotlight Bento Row (3-Card Asymmetric Showcase) -->
+      <section aria-labelledby="spotlightRowHeading" class="space-y-3.5">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-accent"></span>
+            <h2 id="spotlightRowHeading" class="text-xs font-mono uppercase tracking-widest font-semibold text-muted">
+              Barangay Spotlight • Featured Local Picks
+            </h2>
+          </div>
+          <span class="text-[11px] text-muted hidden sm:inline">Live hours checked against your local clock</span>
+        </div>
+
+        <div id="spotlightBentoRow" class="grid grid-cols-1 lg:grid-cols-12 gap-4"></div>
+      </section>
+
+      <!-- 3. Main Directory Cards Grid -->
+      <section aria-labelledby="directoryGridHeading" class="space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 id="directoryGridHeading" class="font-serif text-xl font-bold text-ink">
+              Neighborhood Directory
+            </h2>
+            <p id="directorySummaryText" class="text-xs text-muted mt-0.5">
+              Showing 14 spots across Rodriguez, Rizal
+            </p>
+          </div>
+
+          <button
+            id="clearAllFiltersBtn"
+            type="button"
+            class="smooth-btn tactile-press hidden px-3 py-1.5 rounded-xl bg-accentSoft border border-accent/40 text-accent text-xs font-semibold hover:bg-accent hover:text-on-accent"
+          >
+            Reset All Filters ✕
+          </button>
+        </div>
+
+        <!-- Responsive 2-3 Column Card Grid -->
+        <div id="directoryCardsGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5"></div>
+
+        <!-- Empty Filter / Deleted State -->
+        <div id="emptyFilterState" class="smooth-surface hidden bg-surface rounded-3xl border border-hairline p-10 text-center max-w-md mx-auto my-8 space-y-3">
+          <div class="w-11 h-11 rounded-2xl bg-accentSoft border border-accent/30 text-accent flex items-center justify-center mx-auto">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8" />
+              <path stroke-linecap="round" d="M21 21l-4.35-4.35" />
+            </svg>
+          </div>
+          <h3 id="emptyStateTitle" class="font-serif text-lg font-bold text-ink">No matching spots found</h3>
+          <p id="emptyStateDesc" class="text-xs sm:text-sm text-muted leading-relaxed">
+            Try clearing your search keyword, selecting all barangays, or toggling off the Open Now / Saved filters.
+          </p>
+          <div class="pt-2 flex flex-wrap items-center justify-center gap-2">
+            <button
+              id="emptyStateResetBtn"
+              type="button"
+              class="smooth-btn tactile-press px-5 py-2.5 rounded-xl bg-accent text-on-accent text-xs font-semibold hover:opacity-90"
+            >
+              Reset All Filters
+            </button>
+            <button
+              id="emptyStateRestoreBtn"
+              type="button"
+              class="smooth-btn tactile-press hidden px-4 py-2.5 rounded-xl border border-hairline bg-elevated text-xs font-semibold text-ink hover:border-accent"
+            >
+              Restore Default Spots
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Minimal Editorial Footer -->
+      <footer class="pt-8 pb-4 border-t border-hairline flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-muted">
+        <div><strong>Montalban Pulse</strong> • Rodriguez, Rizal Community Guide</div>
+        <div class="font-mono text-[11px]">Zero Database · Browser LocalStorage</div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- ========================================================================
+       TOAST NOTIFICATION
+       ======================================================================== -->
+  <div id="toastNotification" role="status" aria-live="polite" class="toast-pill fixed bottom-5 right-5 z-50 pointer-events-none">
+    <div class="bg-surface text-ink text-xs font-semibold px-4 py-3 rounded-2xl shadow-xl border border-accent/40 flex items-center gap-2.5">
+      <span class="w-2 h-2 rounded-full bg-accent"></span>
+      <span id="toastMessageText">Saved to your local spots!</span>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 1: SPOT DETAIL INSPECTOR MODAL (No Local Tip; Includes Delete Flow)
+       ======================================================================== -->
+  <div
+    id="spotDetailOverlay"
+    class="overlay-backdrop fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-[2px] flex items-end sm:items-center justify-center p-0 sm:p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="detailSpotTitle"
+  >
+    <div id="spotDetailPanel" class="modal-panel bg-surface w-full sm:max-w-2xl rounded-t-3xl sm:rounded-3xl border border-hairline shadow-2xl max-h-[90vh] overflow-y-auto"></div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 2: "SUBMIT A SPOT" MODAL (No Local Tip Field; With Guardrails)
+       ======================================================================== -->
+  <div
+    id="submitSpotOverlay"
+    class="overlay-backdrop fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-[2px] flex items-end sm:items-center justify-center p-0 sm:p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="submitModalHeading"
+  >
+    <div class="modal-panel bg-surface w-full sm:max-w-xl rounded-t-3xl sm:rounded-3xl border border-hairline shadow-2xl max-h-[92vh] overflow-y-auto p-5 sm:p-7 space-y-5">
+      <div class="flex items-start justify-between gap-4 border-b border-hairline pb-4">
+        <div>
+          <span class="text-[11px] font-mono uppercase tracking-wider text-accent font-semibold">Community Submission</span>
+          <h2 id="submitModalHeading" class="font-serif text-xl sm:text-2xl font-bold text-ink mt-0.5">Submit a Local Spot</h2>
+          <p class="text-xs text-muted mt-0.5">Use public landmarks or roads—avoid private home addresses or personal phone numbers.</p>
+        </div>
+        <button
+          id="closeSubmitSpotBtn"
+          type="button"
+          class="smooth-btn tactile-press p-2 rounded-xl text-muted hover:text-ink hover:bg-elevated"
+          aria-label="Close modal"
+        >
+          ✕
+        </button>
+      </div>
+
+      <form id="submitSpotForm" class="space-y-4">
+        <div id="submitGuardrailAlert" class="hidden rounded-xl border border-accent bg-accentSoft px-3.5 py-2.5 text-xs font-medium text-ink"></div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="sm:col-span-2">
+            <label for="inputSpotName" class="block text-xs font-semibold text-ink mb-1">Spot Name *</label>
+            <input
+              id="inputSpotName"
+              type="text"
+              required
+              placeholder="e.g., Kapehan sa Burgos"
+              class="smooth-btn w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-elevated/60 focus:bg-surface focus:outline-none focus:border-accent text-sm text-ink"
+            />
+          </div>
+
+          <div>
+            <label for="inputSpotCategory" class="block text-xs font-semibold text-ink mb-1">Category *</label>
+            <select
+              id="inputSpotCategory"
+              class="smooth-btn w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-elevated/60 focus:bg-surface focus:outline-none focus:border-accent text-sm text-ink"
+            >
+              <option value="Cafés & Eats">Cafés &amp; Eats</option>
+              <option value="Student & Study Spots">Student &amp; Study Spots</option>
+              <option value="Outdoors & Trails">Outdoors &amp; Trails</option>
+              <option value="Everyday Services">Everyday Services</option>
+              <option value="Local Shops & Markets">Local Shops &amp; Markets</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="inputSpotBarangay" class="block text-xs font-semibold text-ink mb-1">Barangay *</label>
+            <select
+              id="inputSpotBarangay"
+              class="smooth-btn w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-elevated/60 focus:bg-surface focus:outline-none focus:border-accent text-sm text-ink"
+            >
+              <option value="San Isidro">Brgy. San Isidro</option>
+              <option value="Burgos">Brgy. Burgos</option>
+              <option value="San Jose">Brgy. San Jose</option>
+              <option value="Manggahan">Brgy. Manggahan</option>
+              <option value="Wawa">Brgy. Wawa</option>
+              <option value="Rosario">Brgy. Rosario</option>
+            </select>
+          </div>
+
+          <div class="sm:col-span-2">
+            <label for="inputSpotLandmark" class="block text-xs font-semibold text-ink mb-1">Public Landmark / Directions *</label>
+            <input
+              id="inputSpotLandmark"
+              type="text"
+              required
+              placeholder="e.g., Along San Isidro Main Rd., near Eastwind Gate 1"
+              class="smooth-btn w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-elevated/60 focus:bg-surface focus:outline-none focus:border-accent text-sm text-ink"
+            />
+          </div>
+
+          <div>
+            <label for="inputSchedulePreset" class="block text-xs font-semibold text-ink mb-1">Schedule Type *</label>
+            <select
+              id="inputSchedulePreset"
+              class="smooth-btn w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-elevated/60 focus:bg-surface focus:outline-none focus:border-accent text-sm text-ink"
+            >
+              <option value="daily">Daily (Open &amp; Close Hours)</option>
+              <option value="weekend">Weekends Only (Sat–Sun)</option>
+              <option value="always">24/7 Open</option>
+              <option value="varies">Hours Vary / Seasonal</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="inputSpotPrice" class="block text-xs font-semibold text-ink mb-1">Price Tier *</label>
+            <select
+              id="inputSpotPrice"
+              class="smooth-btn w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-elevated/60 focus:bg-surface focus:outline-none focus:border-accent text-sm font-mono text-ink"
+            >
+              <option value="₱">₱ (Budget-Friendly)</option>
+              <option value="₱₱">₱₱ (Moderate)</option>
+              <option value="₱₱₱">₱₱₱ (Higher Tier)</option>
+            </select>
+          </div>
+
+          <div id="customHoursInputsRow" class="sm:col-span-2 grid grid-cols-2 gap-3">
+            <div>
+              <label for="inputOpenTime" class="block text-xs font-semibold text-ink mb-1">Opens At</label>
+              <input id="inputOpenTime" type="time" value="07:00" class="smooth-btn w-full px-3 py-2 rounded-xl border border-hairline bg-elevated/60 text-xs font-mono text-ink" />
+            </div>
+            <div>
+              <label for="inputCloseTime" class="block text-xs font-semibold text-ink mb-1">Closes At</label>
+              <input id="inputCloseTime" type="time" value="21:00" class="smooth-btn w-full px-3 py-2 rounded-xl border border-hairline bg-elevated/60 text-xs font-mono text-ink" />
+            </div>
+          </div>
+
+          <div class="sm:col-span-2">
+            <span class="block text-xs font-semibold text-ink mb-1.5">Accepted Payments</span>
+            <div class="flex flex-wrap gap-2.5">
+              <label class="smooth-btn inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border border-hairline bg-elevated/60 text-xs font-medium text-ink cursor-pointer">
+                <input type="checkbox" name="paymentOption" value="Cash" checked class="accent-current" />
+                <span>Cash</span>
+              </label>
+              <label class="smooth-btn inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border border-hairline bg-elevated/60 text-xs font-medium text-ink cursor-pointer">
+                <input type="checkbox" name="paymentOption" value="GCash" checked class="accent-current" />
+                <span>GCash</span>
+              </label>
+              <label class="smooth-btn inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border border-hairline bg-elevated/60 text-xs font-medium text-ink cursor-pointer">
+                <input type="checkbox" name="paymentOption" value="Maya" class="accent-current" />
+                <span>Maya</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="sm:col-span-2">
+            <label for="inputSpotDescription" class="block text-xs font-semibold text-ink mb-1">Description *</label>
+            <textarea
+              id="inputSpotDescription"
+              rows="2"
+              required
+              placeholder="Briefly describe what this spot offers..."
+              class="smooth-btn w-full px-3.5 py-2 rounded-xl border border-hairline bg-elevated/60 focus:bg-surface focus:outline-none focus:border-accent text-sm text-ink"
+            ></textarea>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-end gap-2.5 pt-3 border-t border-hairline">
+          <button
+            id="cancelSubmitSpotBtn"
+            type="button"
+            class="smooth-btn tactile-press px-4 py-2.5 rounded-xl border border-hairline bg-surface hover:bg-elevated text-xs sm:text-sm font-semibold text-ink"
+          >
+            Cancel
+          </button>
+          <button
+            type="submit"
+            class="smooth-btn tactile-press px-5 py-2.5 rounded-xl bg-accent text-on-accent text-xs sm:text-sm font-semibold hover:opacity-90"
+          >
+            Publish Local Entry
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 3: SETTINGS MODAL (6 Themes, Pattern Toggle, JSON Backup & Reset)
+       ======================================================================== -->
+  <div
+    id="settingsOverlay"
+    class="overlay-backdrop fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-[2px] flex items-end sm:items-center justify-center p-0 sm:p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="settingsModalHeading"
+  >
+    <div class="modal-panel bg-surface w-full sm:max-w-2xl rounded-t-3xl sm:rounded-3xl border border-hairline shadow-2xl max-h-[92vh] overflow-y-auto p-5 sm:p-7 space-y-6">
+      <div class="flex items-start justify-between gap-4 border-b border-hairline pb-4">
+        <div>
+          <span class="text-[11px] font-mono uppercase tracking-wider text-accent font-semibold">Appearance &amp; Local Storage</span>
+          <h2 id="settingsModalHeading" class="font-serif text-xl sm:text-2xl font-bold text-ink mt-0.5">Settings &amp; Themes</h2>
+          <p class="text-xs text-muted mt-0.5">Pick from 6 high-contrast themes, toggle background patterns, or back up your browser data.</p>
+        </div>
+        <button
+          id="closeSettingsBtn"
+          type="button"
+          class="smooth-btn tactile-press p-2 rounded-xl text-muted hover:text-ink hover:bg-elevated"
+          aria-label="Close settings"
+        >
+          ✕
+        </button>
+      </div>
+
+      <!-- 6 Curated Themes Grid -->
+      <div class="space-y-2.5">
+        <div class="text-xs font-mono uppercase tracking-wider text-muted font-semibold">Color Theme (6 Presets)</div>
+        <div id="themeSelectorGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+      </div>
+
+      <!-- Subtle Background Pattern Toggle -->
+      <div class="flex items-center justify-between gap-4 p-4 rounded-2xl bg-elevated/70 border border-hairline">
+        <div>
+          <div class="text-xs sm:text-sm font-semibold text-ink">Subtle Background Pattern</div>
+          <div class="text-xs text-muted">Show low-opacity dots, contours, or grid lines matching each theme.</div>
+        </div>
+        <button
+          id="settingsPatternToggleBtn"
+          type="button"
+          role="switch"
+          aria-checked="true"
+          class="switch-track relative inline-flex h-6 w-11 items-center rounded-full shrink-0 bg-accent"
+        >
+          <span id="settingsPatternThumb" class="switch-thumb inline-block h-4 w-4 rounded-full bg-white shadow-xs translate-x-6"></span>
+        </button>
+      </div>
+
+      <!-- JSON Export / Import Backup -->
+      <div class="space-y-2.5 pt-2 border-t border-hairline">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="text-xs font-mono uppercase tracking-wider text-muted font-semibold">JSON Backup &amp; Restore</span>
+          <div class="flex items-center gap-2">
+            <button id="downloadJsonBtn" type="button" class="smooth-btn tactile-press px-3 py-1.5 rounded-xl border border-hairline bg-elevated hover:border-accent text-xs font-semibold text-ink">
+              Download JSON
+            </button>
+            <button id="exportJsonBtn" type="button" class="smooth-btn tactile-press px-3 py-1.5 rounded-xl border border-hairline bg-elevated hover:border-accent text-xs font-semibold text-ink">
+              Copy JSON
+            </button>
+            <button id="importJsonBtn" type="button" class="smooth-btn tactile-press px-3 py-1.5 rounded-xl border border-hairline bg-surface hover:border-accent text-xs font-semibold text-ink">
+              Restore JSON
+            </button>
+          </div>
+        </div>
+        <textarea
+          id="backupJsonTextarea"
+          rows="2"
+          placeholder="Download or Copy JSON to export your bookmarks, local spots, and deleted defaults—or paste a JSON backup here and click 'Restore JSON'."
+          class="smooth-btn w-full px-3 py-2 rounded-xl border border-hairline bg-elevated/50 focus:bg-surface focus:outline-none focus:border-accent font-mono text-[11px] text-ink"
+        ></textarea>
+      </div>
+
+      <!-- Reset Local Data (With In-Modal Confirmation) -->
+      <div class="pt-3 border-t border-hairline flex flex-wrap items-center justify-between gap-3">
+        <div id="resetConfirmArea" class="flex items-center gap-2">
+          <button
+            id="triggerResetLocalBtn"
+            type="button"
+            class="smooth-btn tactile-press px-3.5 py-2 rounded-xl border border-red-400/60 text-red-600 hover:bg-red-500/10 text-xs font-semibold"
+          >
+            Reset Local Data &amp; Restore 14 Spots
+          </button>
+        </div>
+
+        <button
+          id="doneSettingsBtn"
+          type="button"
+          class="smooth-btn tactile-press px-5 py-2 rounded-xl bg-accent text-on-accent text-xs font-semibold hover:opacity-90"
+        >
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       JAVASCRIPT: DATASET, DYNAMIC HOURS, THEMES, ANIMATIONS & STORAGE
+       ======================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // ----------------------------------------------------------------------
+      // 1. Storage Keys & 6 High-Contrast Themes
+      // ----------------------------------------------------------------------
+      const STORAGE_KEYS = {
+        SAVED: 'mp_saved_ids_v4',
+        CUSTOM_SPOTS: 'mp_custom_spots_v4',
+        DELETED_IDS: 'mp_deleted_ids_v4',
+        THEME: 'mp_theme_v4',
+        PATTERN: 'mp_pattern_v4'
+      };
+
+      const THEMES = [
+        { id: 'sunlit-linen',       name: 'Sunlit Linen',       mode: 'Light', swatches: ['#FBF9F5', '#14231D', '#D95D39', '#2E6F5E'] },
+        { id: 'sierra-sage',        name: 'Sierra Madre Sage',  mode: 'Light', swatches: ['#F2F6F4', '#10241E', '#1F7A5C', '#C86D51'] },
+        { id: 'wawa-dusk',          name: 'Wawa Dusk',          mode: 'Dark',  swatches: ['#121716', '#F4F0E8', '#E86A44', '#4DB696'] },
+        { id: 'riverstone-minimal', name: 'Riverstone Minimal', mode: 'Light', swatches: ['#F5F6F8', '#181A1F', '#2B59C3', '#D98A2B'] },
+        { id: 'midnight-ridge',     name: 'Midnight Ridge',     mode: 'Dark',  swatches: ['#0F141C', '#F5F7FA', '#38BDF8', '#F59E0B'] },
+        { id: 'caramel-espresso',   name: 'Caramel Espresso',   mode: 'Warm',  swatches: ['#F7F2EC', '#231914', '#B45309', '#4D6A53'] }
+      ];
+
+      const CATEGORIES = [
+        'All Spots',
+        'Cafés & Eats',
+        'Student & Study Spots',
+        'Outdoors & Trails',
+        'Everyday Services',
+        'Local Shops & Markets'
+      ];
+
+      const BARANGAYS = [
+        'All Barangays',
+        'San Isidro',
+        'Burgos',
+        'San Jose',
+        'Manggahan',
+        'Wawa',
+        'Rosario'
+      ];
+
+      // ----------------------------------------------------------------------
+      // 2. Pre-Loaded Placeholder Dataset (14 Realistic Spots — No Local Tip)
+      // ----------------------------------------------------------------------
+      const SEED_SPOTS = [
+        {
+          id: 'mp-1',
+          name: 'Kape San Isidro',
+          category: 'Cafés & Eats',
+          barangay: 'San Isidro',
+          landmark: 'Near Eastwind Homes main gate & tricycle terminal',
+          hours: '6:00 AM – 9:00 PM Daily',
+          schedule: { type: 'range', openMin: 360, closeMin: 1260 },
+          priceTier: '₱₱',
+          payments: ['Cash', 'GCash', 'Maya'],
+          description: 'Warm neighborhood espresso bar serving Rizal barako pour-overs, Spanish lattes, and freshly toasted ensaymada.',
+          tags: ['Barako Coffee', 'GCash', 'Morning Spot']
+        },
+        {
+          id: 'mp-2',
+          name: 'Eastwind Study Corner',
+          category: 'Student & Study Spots',
+          barangay: 'San Isidro',
+          landmark: 'Along San Isidro Main Rd., beside the bakery',
+          hours: '8:00 AM – 10:00 PM Daily',
+          schedule: { type: 'range', openMin: 480, closeMin: 1320 },
+          priceTier: '₱',
+          payments: ['Cash', 'GCash'],
+          description: 'Quiet desk-focused study nook equipped with reliable fiber Wi-Fi, desk lamps, and budget iced coffee refills for students.',
+          tags: ['Fiber Wi-Fi', 'Quiet Zone', 'Student Budget']
+        },
+        {
+          id: 'mp-3',
+          name: 'Pamitinan Trailhead Hub',
+          category: 'Outdoors & Trails',
+          barangay: 'Wawa',
+          landmark: 'Wawa Dam jump-off registration area',
+          hours: '4:00 AM – 5:00 PM Daily',
+          schedule: { type: 'range', openMin: 240, closeMin: 1020 },
+          priceTier: '₱',
+          payments: ['Cash'],
+          description: 'Primary hiker jump-off and accredited local guide registration station for Mt. Pamitinan, Mt. Binacayan, and Wawa Gorge.',
+          tags: ['Trailhead', 'Accredited Guides', 'Early Open']
+        },
+        {
+          id: 'mp-4',
+          name: 'Manggahan Print & Digital',
+          category: 'Everyday Services',
+          barangay: 'Manggahan',
+          landmark: 'Near Manggahan Elementary School crossing',
+          hours: '7:00 AM – 8:00 PM Daily',
+          schedule: { type: 'range', openMin: 420, closeMin: 1200 },
+          priceTier: '₱',
+          payments: ['Cash', 'GCash', 'Maya'],
+          description: 'Fast document printing, ID photo packages, ring binding, and laminated school requirements right along the main crossing.',
+          tags: ['Rush Print', 'ID Photos', 'GCash']
+        },
+        {
+          id: 'mp-5',
+          name: 'Burgos Night Lugawan & Tapsi',
+          category: 'Cafés & Eats',
+          barangay: 'Burgos',
+          landmark: 'Along Rodriguez Highway, near Burgos Brgy. Hall',
+          hours: '4:00 PM – 2:00 AM Daily',
+          schedule: { type: 'range', openMin: 960, closeMin: 120 },
+          priceTier: '₱',
+          payments: ['Cash', 'GCash'],
+          description: 'Steaming tokwa’t baboy, garlic tapsilog, and ginger-rich arroz caldo loved by evening commuters and jeepney drivers.',
+          tags: ['Evening & Late', 'Sulit Meals', 'Highway Stop']
+        },
+        {
+          id: 'mp-6',
+          name: 'Avilon Trail Refreshments',
+          category: 'Cafés & Eats',
+          barangay: 'San Isidro',
+          landmark: '5 mins before Avilon Zoo entrance gate',
+          hours: '7:30 AM – 6:30 PM Daily',
+          schedule: { type: 'range', openMin: 450, closeMin: 1110 },
+          priceTier: '₱₱',
+          payments: ['Cash', 'GCash'],
+          description: 'Breezy shaded rest stop serving chilled buko shakes, halo-halo, and local kasuy snacks for cyclists and families.',
+          tags: ['Cyclist Friendly', 'Fresh Buko', 'Shaded']
+        },
+        {
+          id: 'mp-7',
+          name: 'San Jose Co-Work & Brew',
+          category: 'Student & Study Spots',
+          barangay: 'San Jose',
+          landmark: '2nd Floor, near Montalban Town Center',
+          hours: '9:00 AM – 11:00 PM (Mon–Sat)',
+          schedule: { type: 'range', openMin: 540, closeMin: 1380, days: [1, 2, 3, 4, 5, 6] },
+          priceTier: '₱₱',
+          payments: ['Cash', 'GCash', 'Maya'],
+          description: 'Air-conditioned remote work and thesis lounge offering ergonomic seating, power strips at every table, and specialty cold brew.',
+          tags: ['Co-Working', 'Power Outlets', 'AC Lounge']
+        },
+        {
+          id: 'mp-8',
+          name: 'Wawa Bamboo Raft & Picnic Cove',
+          category: 'Outdoors & Trails',
+          barangay: 'Wawa',
+          landmark: 'Lower Wawa Riverbank, past the hanging bridge',
+          hours: '6:00 AM – 5:00 PM Daily',
+          schedule: { type: 'range', openMin: 360, closeMin: 1020 },
+          priceTier: '₱₱',
+          payments: ['Cash'],
+          description: 'Riverside bamboo cottages and guided balsa raft crossings framed by dramatic karst cliffs and cool mountain stream water.',
+          tags: ['Bamboo Raft', 'Picnic Cottages', 'River View']
+        },
+        {
+          id: 'mp-9',
+          name: 'Rosario Weekend Farmers’ Tiangge',
+          category: 'Local Shops & Markets',
+          barangay: 'Rosario',
+          landmark: 'Rosario covered court plaza',
+          hours: '5:00 AM – 1:00 PM (Sat–Sun)',
+          schedule: { type: 'weekend', openMin: 300, closeMin: 780 },
+          priceTier: '₱',
+          payments: ['Cash', 'GCash'],
+          description: 'Community produce market featuring upland Rizal greens, native saba bananas, local honey, and handmade kakanin.',
+          tags: ['Fresh Harvest', 'Weekend Market', 'Local Growers']
+        },
+        {
+          id: 'mp-10',
+          name: 'Montalban Bike & Trail Repair',
+          category: 'Everyday Services',
+          barangay: 'Burgos',
+          landmark: 'Near Litex–Montalban jeepney stop',
+          hours: '7:00 AM – 7:00 PM Daily',
+          schedule: { type: 'range', openMin: 420, closeMin: 1140 },
+          priceTier: '₱₱',
+          payments: ['Cash', 'GCash', 'Maya'],
+          description: 'Full-service mountain bike and commuter tune-ups, brake bleeding, inner tube replacements, and trail gear essentials.',
+          tags: ['MTB Service', 'Quick Tune-Up', 'GCash']
+        },
+        {
+          id: 'mp-11',
+          name: 'Kasiglahan Craft & Pasalubong Nook',
+          category: 'Local Shops & Markets',
+          barangay: 'San Jose',
+          landmark: 'Kasiglahan Village Phase 1 commercial strip',
+          hours: '4:00 PM – 9:00 PM (Tue–Sun)',
+          schedule: { type: 'range', openMin: 960, closeMin: 1260, days: [0, 2, 3, 4, 5, 6] },
+          priceTier: '₱₱',
+          payments: ['Cash', 'GCash'],
+          description: 'Curated neighborhood boutique showcasing woven Rizal bags, scented soy candles, and locally roasted coffee gift packs.',
+          tags: ['Local Crafts', 'Pasalubong', 'Evening Hours']
+        },
+        {
+          id: 'mp-12',
+          name: 'San Isidro Community Laundry & Press',
+          category: 'Everyday Services',
+          barangay: 'San Isidro',
+          landmark: 'Eastwind Phase 2 commercial row',
+          hours: '7:00 AM – 8:00 PM Daily',
+          schedule: { type: 'range', openMin: 420, closeMin: 1200 },
+          priceTier: '₱',
+          payments: ['Cash', 'GCash'],
+          description: 'Wash-dry-fold laundry service, comforter cleaning, and uniform pressing along the San Isidro neighborhood row.',
+          tags: ['Wash & Fold', 'Uniform Press', 'GCash']
+        },
+        {
+          id: 'mp-13',
+          name: 'Hapunang Banoi Viewdeck Kiosk',
+          category: 'Outdoors & Trails',
+          barangay: 'Wawa',
+          landmark: 'Upper trail saddle overlooking Sierra Madre',
+          hours: '5:30 AM – 3:00 PM Daily',
+          schedule: { type: 'range', openMin: 330, closeMin: 900 },
+          priceTier: '₱',
+          payments: ['Cash'],
+          description: 'Trailside refreshment hut serving hot cup noodles, brewed mountain coffee, and salted eggs for climbers resting along the ridge.',
+          tags: ['Summit View', 'Hot Coffee', 'Hiker Stop']
+        },
+        {
+          id: 'mp-14',
+          name: 'Town Center Tech & Gadget Clinic',
+          category: 'Everyday Services',
+          barangay: 'San Jose',
+          landmark: 'Across Montalban Town Center west exit',
+          hours: '9:00 AM – 7:30 PM Daily',
+          schedule: { type: 'range', openMin: 540, closeMin: 1170 },
+          priceTier: '₱₱',
+          payments: ['Cash', 'GCash', 'Maya'],
+          description: 'Laptop SSD/RAM upgrades, screen replacements, battery swaps, and clean-up diagnostics for students and WFH locals.',
+          tags: ['Laptop Repair', 'SSD Upgrade', 'Diagnostics']
+        }
+      ];
+
+      // ----------------------------------------------------------------------
+      // 3. Application State
+      // ----------------------------------------------------------------------
+      const state = {
+        spots: [],
+        savedIds: new Set(),
+        deletedDefaultIds: new Set(),
+        theme: 'sunlit-linen',
+        patternEnabled: true,
+        searchQuery: '',
+        selectedCategory: 'All Spots',
+        selectedBarangay: 'All Barangays',
+        sortBy: 'featured',
+        onlyOpenNow: false,
+        onlySaved: false,
+        pendingDeleteId: null,
+        pendingConfirmReset: false,
+        prevStats: { total: 0, barangays: 0, open: 0, saved: 0 }
+      };
+
+      // ----------------------------------------------------------------------
+      // 4. Dynamic Time-Aware Open/Closed Status Evaluator
+      // ----------------------------------------------------------------------
+      function evaluateOpenStatus(spot, now = new Date()) {
+        const sched = spot.schedule;
+        if (!sched || sched.type === 'always') {
+          return { isOpen: true, label: 'Open 24/7' };
+        }
+        if (sched.type === 'varies') {
+          return { isOpen: false, label: 'Hours Vary' };
+        }
+
+        const day = now.getDay(); // 0 = Sun .. 6 = Sat
+        const minutesNow = now.getHours() * 60 + now.getMinutes();
+
+        if (sched.type === 'weekend') {
+          const isWeekend = day === 0 || day === 6;
+          if (!isWeekend) return { isOpen: false, label: 'Weekends Only' };
+          return {
+            isOpen: minutesNow >= sched.openMin && minutesNow <= sched.closeMin,
+            label: minutesNow >= sched.openMin && minutesNow <= sched.closeMin ? 'Open Now' : 'Closed'
+          };
+        }
+
+        if (Array.isArray(sched.days) && !sched.days.includes(day)) {
+          return { isOpen: false, label: 'Closed Today' };
+        }
+
+        const openMin = typeof sched.openMin === 'number' ? sched.openMin : 420;
+        const closeMin = typeof sched.closeMin === 'number' ? sched.closeMin : 1200;
+
+        let isOpenNow = false;
+        if (closeMin < openMin) {
+          isOpenNow = minutesNow >= openMin || minutesNow <= closeMin;
+        } else {
+          isOpenNow = minutesNow >= openMin && minutesNow <= closeMin;
+        }
+
+        return {
+          isOpen: isOpenNow,
+          label: isOpenNow ? 'Open Now' : 'Closed'
+        };
+      }
+
+      // ----------------------------------------------------------------------
+      // 5. LocalStorage Persistence & Rebuild Spots List
+      // ----------------------------------------------------------------------
+      function rebuildSpotsList() {
+        const customOnly = state.spots.filter(s => s.communityAdded && !state.deletedDefaultIds.has(s.id));
+        const activeSeed = SEED_SPOTS.filter(s => !state.deletedDefaultIds.has(s.id)).map(s => ({
+          ...s,
+          communityAdded: false
+        }));
+        state.spots = [...customOnly, ...activeSeed];
+      }
+
+      function loadStateFromStorage() {
+        try {
+          const savedTheme = localStorage.getItem(STORAGE_KEYS.THEME);
+          if (savedTheme && THEMES.some(t => t.id === savedTheme)) {
+            state.theme = savedTheme;
+          }
+
+          const savedPattern = localStorage.getItem(STORAGE_KEYS.PATTERN);
+          if (savedPattern !== null) {
+            state.patternEnabled = savedPattern === 'true';
+          }
+
+          const savedIdsRaw = JSON.parse(localStorage.getItem(STORAGE_KEYS.SAVED) || '[]');
+          state.savedIds = new Set(Array.isArray(savedIdsRaw) ? savedIdsRaw : []);
+
+          const deletedRaw = JSON.parse(localStorage.getItem(STORAGE_KEYS.DELETED_IDS) || '[]');
+          state.deletedDefaultIds = new Set(Array.isArray(deletedRaw) ? deletedRaw : []);
+
+          const customRaw = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOM_SPOTS) || '[]');
+          const validCustom = Array.isArray(customRaw) ? customRaw : [];
+
+          const activeSeed = SEED_SPOTS.filter(s => !state.deletedDefaultIds.has(s.id));
+          state.spots = [...validCustom, ...activeSeed];
+        } catch (err) {
+          state.spots = [...SEED_SPOTS];
+        }
+
+        applyThemeAndPatternToDocument();
+      }
+
+      function saveStateToStorage() {
+        try {
+          localStorage.setItem(STORAGE_KEYS.THEME, state.theme);
+          localStorage.setItem(STORAGE_KEYS.PATTERN, String(state.patternEnabled));
+          localStorage.setItem(STORAGE_KEYS.SAVED, JSON.stringify([...state.savedIds]));
+          localStorage.setItem(STORAGE_KEYS.DELETED_IDS, JSON.stringify([...state.deletedDefaultIds]));
+          const customSpots = state.spots.filter(s => s.communityAdded);
+          localStorage.setItem(STORAGE_KEYS.CUSTOM_SPOTS, JSON.stringify(customSpots));
+        } catch (err) { /* ignore storage quota errors */ }
+      }
+
+      function applyThemeAndPatternToDocument() {
+        document.documentElement.setAttribute('data-theme', state.theme);
+        document.documentElement.setAttribute('data-pattern', state.patternEnabled ? 'on' : 'off');
+      }
+
+      // ----------------------------------------------------------------------
+      // 6. Custom Category SVG Icons & Utilities
+      // ----------------------------------------------------------------------
+      function getCategorySvgIcon(categoryName, sizeClass = 'w-4 h-4') {
+        switch (categoryName) {
+          case 'Cafés & Eats':
+            return `<svg class="${sizeClass} card-svg text-accent" fill="none" stroke="currentColor" stroke-width="1.85" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z" />
+              <path stroke-linecap="round" d="M6 2v3M10 2v3M14 2v3" />
+            </svg>`;
+          case 'Student & Study Spots':
+            return `<svg class="${sizeClass} card-svg text-secondary" fill="none" stroke="currentColor" stroke-width="1.85" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>`;
+          case 'Outdoors & Trails':
+            return `<svg class="${sizeClass} card-svg text-secondary" fill="none" stroke="currentColor" stroke-width="1.85" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 20l6.5-11 4.5 7 3-4.5L21 20H3z" />
+              <circle cx="17.5" cy="6.5" r="2" />
+            </svg>`;
+          case 'Everyday Services':
+            return `<svg class="${sizeClass} card-svg text-accent" fill="none" stroke="currentColor" stroke-width="1.85" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" />
+            </svg>`;
+          case 'Local Shops & Markets':
+            return `<svg class="${sizeClass} card-svg text-secondary" fill="none" stroke="currentColor" stroke-width="1.85" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 9l2-4h14l2 4M4 9v10a1 1 0 001 1h14a1 1 0 001-1V9M9 20v-6h6v6" />
+            </svg>`;
+          default:
+            return `<svg class="${sizeClass} card-svg text-ink" fill="none" stroke="currentColor" stroke-width="1.85" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" />
+              <path stroke-linecap="round" d="M12 8v8M8 12h8" />
+            </svg>`;
+        }
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function animateCount(el, fromVal, toVal) {
+        if (!el) return;
+        if (fromVal === toVal) {
+          el.textContent = String(toVal);
+          return;
+        }
+        const duration = 340;
+        const start = performance.now();
+        function step(now) {
+          const p = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = String(Math.round(fromVal + (toVal - fromVal) * eased));
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      let toastTimer = null;
+      function showToast(message) {
+        const toastEl = document.getElementById('toastNotification');
+        const textEl = document.getElementById('toastMessageText');
+        textEl.textContent = message;
+        toastEl.classList.add('is-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove('is-visible');
+        }, 2300);
+      }
+
+      function copyToClipboard(text, label) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(`Copied ${label}`);
+        } catch (err) {
+          showToast('Unable to copy text');
+        }
+        document.body.removeChild(ta);
+      }
+
+      // Cute floating sparkle burst around bookmark button
+      function spawnBookmarkSparkles(anchorEl, isSaving) {
+        if (!anchorEl) return;
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+        const rect = anchorEl.getBoundingClientRect();
+        const cx = rect.left + rect.width / 2;
+        const cy = rect.top + rect.height / 2;
+        const glyphs = isSaving ? ['✦', '♥', '✧', '★'] : ['✧', '·', '✦'];
+        const offsets = [
+          { tx: '-20px', ty: '-22px' },
+          { tx: '22px',  ty: '-20px' },
+          { tx: '-24px', ty: '4px' },
+          { tx: '24px',  ty: '6px' }
+        ];
+
+        offsets.forEach((off, idx) => {
+          const dot = document.createElement('span');
+          dot.className = 'sparkle-dot text-accent';
+          dot.textContent = glyphs[idx % glyphs.length];
+          dot.style.left = `${cx}px`;
+          dot.style.top = `${cy}px`;
+          dot.style.setProperty('--tx', off.tx);
+          dot.style.setProperty('--ty', off.ty);
+          document.body.appendChild(dot);
+          setTimeout(() => dot.remove(), 680);
+        });
+      }
+
+      // ----------------------------------------------------------------------
+      // 7. Filtering & Sorting Pipeline (No Upvote Sorting)
+      // ----------------------------------------------------------------------
+      function getFilteredSpots() {
+        const q = state.searchQuery.trim().toLowerCase();
+
+        const filtered = state.spots.filter(spot => {
+          if (state.onlySaved && !state.savedIds.has(spot.id)) return false;
+          if (state.selectedCategory !== 'All Spots' && spot.category !== state.selectedCategory) return false;
+          if (state.selectedBarangay !== 'All Barangays' && spot.barangay !== state.selectedBarangay) return false;
+          if (state.onlyOpenNow && !evaluateOpenStatus(spot).isOpen) return false;
+
+          if (q) {
+            const hay = [
+              spot.name,
+              spot.category,
+              spot.barangay,
+              spot.landmark,
+              spot.description,
+              ...(spot.tags || []),
+              ...(spot.payments || [])
+            ].join(' ').toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        const list = [...filtered];
+        if (state.sortBy === 'name_asc') {
+          list.sort((a, b) => a.name.localeCompare(b.name));
+        } else if (state.sortBy === 'barangay') {
+          list.sort((a, b) => a.barangay.localeCompare(b.barangay) || a.name.localeCompare(b.name));
+        } else if (state.sortBy === 'saved_first') {
+          list.sort((a, b) => {
+            const aSaved = state.savedIds.has(a.id) ? 0 : 1;
+            const bSaved = state.savedIds.has(b.id) ? 0 : 1;
+            return aSaved - bSaved || a.name.localeCompare(b.name);
+          });
+        } else {
+          list.sort((a, b) => {
+            if (a.communityAdded !== b.communityAdded) return a.communityAdded ? -1 : 1;
+            return 0;
+          });
+        }
+        return list;
+      }
+
+      // ----------------------------------------------------------------------
+      // 8. Render Left Discovery Rail (No Upvotes, With Settings Button)
+      // ----------------------------------------------------------------------
+      function buildDiscoveryRailMarkup() {
+        const totalSpots = state.spots.length;
+        const savedCount = state.savedIds.size;
+
+        const categoryButtonsHtml = CATEGORIES.map(catName => {
+          const count = catName === 'All Spots'
+            ? totalSpots
+            : state.spots.filter(s => s.category === catName).length;
+          const active = state.selectedCategory === catName;
+
+          return `
+            <button
+              type="button"
+              data-rail-category="${escapeHtml(catName)}"
+              class="smooth-btn tactile-press w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-semibold ${
+                active
+                  ? 'bg-accent text-on-accent shadow-2xs'
+                  : 'text-muted hover:text-ink hover:bg-elevated'
+              }"
+            >
+              <span class="flex items-center gap-2.5 min-w-0">
+                <span class="shrink-0 ${active ? '[&>svg]:text-on-accent' : ''}">
+                  ${getCategorySvgIcon(catName, 'w-4 h-4')}
+                </span>
+                <span class="truncate">${escapeHtml(catName)}</span>
+              </span>
+              <span class="smooth-btn font-mono text-[11px] px-2 py-0.5 rounded-lg shrink-0 ${
+                active ? 'bg-black/20 text-on-accent' : 'bg-badgeBg text-badgeText border border-hairline'
+              }">${count}</span>
+            </button>
+          `;
+        }).join('');
+
+        return `
+          <div class="space-y-5">
+            <!-- Brand Header with Pulsing Emerald Live Beacon -->
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-2xl bg-accent text-on-accent flex items-center justify-center font-serif font-bold text-lg shrink-0">
+                M
+              </div>
+              <div class="min-w-0">
+                <div class="flex items-center gap-2">
+                  <span class="font-serif font-bold text-lg tracking-tight text-ink leading-none truncate">Montalban Pulse</span>
+                  <span class="relative flex h-2.5 w-2.5 live-beacon shrink-0" title="Live Local Clock">
+                    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                  </span>
+                </div>
+                <p class="text-[11px] text-muted mt-1 truncate">Rodriguez, Rizal Community Guide</p>
+              </div>
+            </div>
+
+            <!-- Live Search Input with Clear (×) Button -->
+            <div class="relative flex items-center">
+              <svg class="w-4 h-4 text-muted absolute left-3 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="8" />
+                <path stroke-linecap="round" d="M21 21l-4.35-4.35" />
+              </svg>
+              <input
+                type="text"
+                data-rail-search="true"
+                value="${escapeHtml(state.searchQuery)}"
+                placeholder="Search spots, landmarks..."
+                aria-label="Search spots, landmarks, descriptions, and tags"
+                class="smooth-btn w-full pl-9 pr-8 py-2.5 rounded-xl border border-hairline bg-surface focus:outline-none focus:ring-2 focus:ring-accent/30 focus:border-accent text-xs text-ink placeholder:text-muted/70"
+              />
+              <button
+                type="button"
+                data-rail-clear-search="true"
+                aria-label="Clear search"
+                class="${state.searchQuery.trim() ? '' : 'hidden'} absolute right-2.5 text-xs text-muted hover:text-ink font-mono px-1"
+              >
+                ×
+              </button>
+            </div>
+
+            <!-- Vertical Category Filter List -->
+            <div class="space-y-1.5">
+              <div class="text-[10px] font-mono uppercase tracking-widest text-muted font-semibold px-1">
+                Categories
+              </div>
+              <nav aria-label="Category Filters" class="space-y-1">
+                ${categoryButtonsHtml}
+              </nav>
+            </div>
+
+            <!-- Open Now Only Switch + Saved Bookmarks Only Filter -->
+            <div class="space-y-2 pt-3 border-t border-hairline">
+              <button
+                type="button"
+                data-rail-toggle="openNow"
+                aria-pressed="${state.onlyOpenNow}"
+                class="smooth-btn tactile-press w-full flex items-center justify-between px-3 py-2.5 rounded-xl bg-surface border border-hairline hover:border-accent"
+              >
+                <span class="text-xs font-semibold text-ink">Open Now Only</span>
+                <span class="switch-track relative inline-flex h-5 w-9 items-center rounded-full ${state.onlyOpenNow ? 'bg-secondary' : 'bg-hairline'}">
+                  <span class="switch-thumb inline-block h-3.5 w-3.5 transform rounded-full bg-white shadow-2xs ${state.onlyOpenNow ? 'translate-x-4.5' : 'translate-x-1'}"></span>
+                </span>
+              </button>
+
+              <button
+                type="button"
+                data-rail-toggle="saved"
+                aria-pressed="${state.onlySaved}"
+                class="smooth-btn tactile-press w-full flex items-center justify-between px-3 py-2.5 rounded-xl border text-xs font-semibold ${
+                  state.onlySaved
+                    ? 'bg-accentSoft border-accent text-accent'
+                    : 'bg-surface border-hairline text-ink hover:border-accent'
+                }"
+              >
+                <span class="inline-flex items-center gap-2">
+                  <svg class="w-4 h-4 text-accent ${state.onlySaved ? 'fill-current' : ''}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+                  </svg>
+                  <span>Saved Bookmarks Only</span>
+                </span>
+                <span class="smooth-btn font-mono text-[11px] px-2 py-0.5 rounded-lg ${
+                  state.onlySaved ? 'bg-accent text-on-accent' : 'bg-badgeBg text-badgeText border border-hairline'
+                }">${savedCount}</span>
+              </button>
+            </div>
+
+            <!-- 2x2 Live Stats Card -->
+            <div class="grid grid-cols-2 gap-2">
+              <div class="smooth-surface bg-surface rounded-xl border border-hairline p-2.5">
+                <div class="text-[10px] text-muted">Total Spots</div>
+                <div data-stat-key="total" class="font-mono text-base font-bold text-ink mt-0.5">${state.prevStats.total}</div>
+              </div>
+              <div class="smooth-surface bg-surface rounded-xl border border-hairline p-2.5">
+                <div class="text-[10px] text-muted">Barangays</div>
+                <div data-stat-key="barangays" class="font-mono text-base font-bold text-ink mt-0.5">${state.prevStats.barangays}</div>
+              </div>
+              <div class="smooth-surface bg-surface rounded-xl border border-hairline p-2.5">
+                <div class="text-[10px] text-muted flex items-center gap-1">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                  Open Now
+                </div>
+                <div data-stat-key="open" class="font-mono text-base font-bold text-secondary mt-0.5">${state.prevStats.open}</div>
+              </div>
+              <div class="smooth-surface bg-surface rounded-xl border border-hairline p-2.5">
+                <div class="text-[10px] text-muted">Saved Spots</div>
+                <div data-stat-key="saved" class="font-mono text-base font-bold text-accent mt-0.5">${state.prevStats.saved}</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Primary CTA + Settings & Theme Button -->
+          <div class="space-y-2 pt-2 border-t border-hairline">
+            <button
+              type="button"
+              data-rail-submit-cta="true"
+              class="smooth-btn tactile-press w-full py-3 px-4 rounded-2xl bg-accent text-on-accent text-xs font-semibold hover:opacity-90 flex items-center justify-center gap-2"
+            >
+              <span>+ Submit a Spot</span>
+            </button>
+            <button
+              type="button"
+              data-rail-settings-btn="true"
+              class="smooth-btn tactile-press w-full py-2.5 px-4 rounded-2xl border border-hairline bg-surface hover:border-accent text-xs font-semibold text-ink flex items-center justify-center gap-2"
+            >
+              <svg class="w-4 h-4 text-muted" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+              <span>Settings &amp; Theme</span>
+            </button>
+          </div>
+        `;
+      }
+
+      function closeMobileDrawer() {
+        closeOverlay(document.getElementById('mobileDrawerOverlay'));
+      }
+
+      function renderDiscoveryRail() {
+        const html = buildDiscoveryRailMarkup();
+        document.getElementById('desktopRailContent').innerHTML = html;
+        document.getElementById('mobileRailContent').innerHTML = html;
+
+        const nextStats = {
+          total: state.spots.length,
+          barangays: new Set(state.spots.map(s => s.barangay)).size,
+          open: state.spots.filter(s => evaluateOpenStatus(s).isOpen).length,
+          saved: state.savedIds.size
+        };
+
+        document.querySelectorAll('[data-stat-key="total"]').forEach(el => animateCount(el, state.prevStats.total, nextStats.total));
+        document.querySelectorAll('[data-stat-key="barangays"]').forEach(el => animateCount(el, state.prevStats.barangays, nextStats.barangays));
+        document.querySelectorAll('[data-stat-key="open"]').forEach(el => animateCount(el, state.prevStats.open, nextStats.open));
+        document.querySelectorAll('[data-stat-key="saved"]').forEach(el => animateCount(el, state.prevStats.saved, nextStats.saved));
+        state.prevStats = nextStats;
+
+        document.querySelectorAll('[data-rail-search]').forEach(inp => {
+          inp.addEventListener('input', (e) => {
+            state.searchQuery = e.target.value;
+            document.querySelectorAll('[data-rail-search]').forEach(other => {
+              if (other !== inp) other.value = state.searchQuery;
+            });
+            document.querySelectorAll('[data-rail-clear-search]').forEach(b => {
+              b.classList.toggle('hidden', state.searchQuery.trim() === '');
+            });
+            renderDirectoryGrid();
+          });
+        });
+
+        document.querySelectorAll('[data-rail-clear-search]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.searchQuery = '';
+            document.querySelectorAll('[data-rail-search]').forEach(i => { i.value = ''; });
+            document.querySelectorAll('[data-rail-clear-search]').forEach(b => b.classList.add('hidden'));
+            renderDirectoryGrid();
+          });
+        });
+
+        document.querySelectorAll('[data-rail-category]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.selectedCategory = btn.dataset.railCategory;
+            closeMobileDrawer();
+            renderApp();
+          });
+        });
+
+        document.querySelectorAll('[data-rail-toggle="openNow"]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.onlyOpenNow = !state.onlyOpenNow;
+            renderApp();
+          });
+        });
+
+        document.querySelectorAll('[data-rail-toggle="saved"]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.onlySaved = !state.onlySaved;
+            closeMobileDrawer();
+            renderApp();
+          });
+        });
+
+        document.querySelectorAll('[data-rail-submit-cta]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            closeMobileDrawer();
+            openSubmitModal();
+          });
+        });
+
+        document.querySelectorAll('[data-rail-settings-btn]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            closeMobileDrawer();
+            openSettingsModal();
+          });
+        });
+      }
+
+      // ----------------------------------------------------------------------
+      // 9. Render Barangay Pills, Asymmetric Bento Spotlight & Directory Grid
+      // ----------------------------------------------------------------------
+      function renderBarangayPills() {
+        const container = document.getElementById('barangayPillsRow');
+        container.innerHTML = BARANGAYS.map(brgy => {
+          const active = state.selectedBarangay === brgy;
+          return `
+            <button
+              type="button"
+              data-brgy-pill="${escapeHtml(brgy)}"
+              class="smooth-btn tactile-press shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-semibold border ${
+                active
+                  ? 'bg-accent text-on-accent border-accent shadow-2xs'
+                  : 'bg-elevated/60 text-muted border-hairline hover:text-ink hover:border-accent'
+              }"
+            >
+              ${escapeHtml(brgy === 'All Barangays' ? 'All Barangays' : `Brgy. ${brgy}`)}
+            </button>
+          `;
+        }).join('');
+
+        container.querySelectorAll('[data-brgy-pill]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.selectedBarangay = btn.dataset.brgyPill;
+            renderApp();
+          });
+        });
+      }
+
+      function renderSpotlightBento() {
+        const container = document.getElementById('spotlightBentoRow');
+        const spotlightIds = ['mp-3', 'mp-1', 'mp-7'];
+        const picks = spotlightIds
+          .map(id => state.spots.find(s => s.id === id))
+          .filter(Boolean);
+
+        const fallback = picks.length > 0 ? picks : state.spots.slice(0, 3);
+        const spans = ['lg:col-span-5', 'lg:col-span-4', 'lg:col-span-3'];
+
+        container.innerHTML = fallback.map((spot, idx) => {
+          const status = evaluateOpenStatus(spot);
+          return `
+            <article
+              data-spotlight-id="${escapeHtml(spot.id)}"
+              class="directory-card smooth-surface ${spans[idx] || 'lg:col-span-4'} bg-surface rounded-3xl border border-hairline p-5 flex flex-col justify-between cursor-pointer"
+            >
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-accentSoft border border-accent/25 text-[11px] font-semibold text-accent">
+                    ${getCategorySvgIcon(spot.category, 'w-3.5 h-3.5')}
+                    <span>${escapeHtml(spot.category)}</span>
+                  </span>
+                  <span class="font-mono text-[11px] font-semibold ${status.isOpen ? 'text-secondary' : 'text-muted'}">
+                    ${escapeHtml(status.label)}
+                  </span>
+                </div>
+
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-ink leading-snug">
+                  ${escapeHtml(spot.name)}
+                </h3>
+
+                <p class="text-xs text-muted line-clamp-1">
+                  Brgy. ${escapeHtml(spot.barangay)} • ${escapeHtml(spot.landmark)}
+                </p>
+              </div>
+
+              <div class="mt-4 pt-3 border-t border-hairline flex items-center justify-between text-xs">
+                <span class="font-mono text-[11px] text-muted">${escapeHtml(spot.priceTier)} • ${escapeHtml(spot.hours)}</span>
+                <span class="font-semibold text-accent inline-flex items-center gap-1">
+                  <span>View Details</span>
+                  <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        container.querySelectorAll('[data-spotlight-id]').forEach(card => {
+          card.addEventListener('click', () => openDetailModal(card.dataset.spotlightId));
+        });
+      }
+
+      function renderDirectoryGrid() {
+        const gridEl = document.getElementById('directoryCardsGrid');
+        const emptyEl = document.getElementById('emptyFilterState');
+        const emptyTitle = document.getElementById('emptyStateTitle');
+        const emptyDesc = document.getElementById('emptyStateDesc');
+        const restoreBtn = document.getElementById('emptyStateRestoreBtn');
+        const summaryEl = document.getElementById('directorySummaryText');
+        const resetBtn = document.getElementById('clearAllFiltersBtn');
+
+        const spots = getFilteredSpots();
+        const hasFilters =
+          state.searchQuery.trim() !== '' ||
+          state.selectedCategory !== 'All Spots' ||
+          state.selectedBarangay !== 'All Barangays' ||
+          state.onlyOpenNow ||
+          state.onlySaved;
+
+        resetBtn.classList.toggle('hidden', !hasFilters);
+
+        const brgyLabel = state.selectedBarangay === 'All Barangays'
+          ? 'across Rodriguez, Rizal'
+          : `in Brgy. ${state.selectedBarangay}`;
+        summaryEl.textContent = `Showing ${spots.length} ${state.onlySaved ? 'saved ' : ''}spot${spots.length === 1 ? '' : 's'} ${brgyLabel}`;
+
+        if (spots.length === 0) {
+          gridEl.innerHTML = '';
+          emptyEl.classList.remove('hidden');
+
+          if (state.spots.length === 0) {
+            emptyTitle.textContent = 'All spots in this view have been removed';
+            emptyDesc.textContent = 'You can restore the 14 default Rodriguez, Rizal sample spots anytime.';
+            restoreBtn.classList.remove('hidden');
+          } else {
+            emptyTitle.textContent = 'No matching spots found';
+            emptyDesc.textContent = 'Try clearing your search keyword, selecting all barangays, or toggling off Open Now / Saved filters.';
+            restoreBtn.classList.add('hidden');
+          }
+          return;
+        }
+
+        emptyEl.classList.add('hidden');
+
+        gridEl.innerHTML = spots.map((spot, idx) => {
+          const status = evaluateOpenStatus(spot);
+          const isSaved = state.savedIds.has(spot.id);
+          const staggerMs = Math.min(idx * 40, 480);
+
+          return `
+            <article
+              data-spot-card-id="${escapeHtml(spot.id)}"
+              style="animation-delay: ${staggerMs}ms;"
+              class="directory-card card-wave-enter smooth-surface bg-surface rounded-3xl border border-hairline overflow-hidden flex flex-col justify-between cursor-pointer"
+            >
+              <div>
+                <!-- Category Header Strip with Custom SVG Icon -->
+                <div class="bg-elevated/80 px-5 py-3.5 border-b border-hairline flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2.5 min-w-0">
+                    <div class="w-8 h-8 rounded-xl bg-surface border border-hairline flex items-center justify-center shrink-0">
+                      ${getCategorySvgIcon(spot.category, 'w-4 h-4')}
+                    </div>
+                    <span class="text-xs font-semibold text-ink truncate">
+                      ${escapeHtml(spot.category)}
+                    </span>
+                  </div>
+
+                  <span class="smooth-btn inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-mono shrink-0 ${
+                    status.isOpen
+                      ? 'bg-secondary/15 text-secondary border border-secondary/30 font-semibold'
+                      : 'bg-badgeBg text-muted border border-hairline'
+                  }">
+                    <span class="w-1.5 h-1.5 rounded-full ${status.isOpen ? 'bg-emerald-500' : 'bg-muted/50'}"></span>
+                    ${escapeHtml(status.label)}
+                  </span>
+                </div>
+
+                <!-- Card Body -->
+                <div class="p-5 space-y-3">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="smooth-btn px-2.5 py-0.5 rounded-lg bg-badgeBg border border-hairline font-mono text-[11px] font-medium text-badgeText">
+                      Brgy. ${escapeHtml(spot.barangay)}
+                    </span>
+                    <span class="font-mono text-xs font-semibold text-muted">${escapeHtml(spot.priceTier)}</span>
+                    ${spot.communityAdded ? `
+                      <span class="px-2 py-0.5 rounded-lg bg-accentSoft border border-accent/35 font-mono text-[10px] font-semibold text-accent">
+                        Local Entry (Unverified)
+                      </span>
+                    ` : ''}
+                  </div>
+
+                  <div>
+                    <h3 class="font-serif text-lg font-bold text-ink leading-snug">
+                      ${escapeHtml(spot.name)}
+                    </h3>
+                    <p class="text-xs sm:text-sm text-muted leading-relaxed mt-1.5 line-clamp-2">
+                      ${escapeHtml(spot.description)}
+                    </p>
+                  </div>
+
+                  <div class="smooth-surface flex items-start gap-1.5 text-xs text-ink/90 bg-elevated/60 rounded-xl px-3 py-2 border border-hairline/80">
+                    <svg class="w-3.5 h-3.5 text-accent shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z" />
+                      <circle cx="12" cy="11" r="2" />
+                    </svg>
+                    <span class="line-clamp-1">${escapeHtml(spot.landmark)}</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card Footer: Cute Animated Bookmark + Subtle Delete Spot Button -->
+              <div class="px-5 py-3.5 border-t border-hairline bg-elevated/30 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <button
+                    type="button"
+                    data-card-btn="bookmark"
+                    data-id="${escapeHtml(spot.id)}"
+                    aria-pressed="${isSaved}"
+                    aria-label="${isSaved ? 'Remove bookmark' : 'Save bookmark'}"
+                    class="smooth-btn tactile-press inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-semibold ${
+                      isSaved
+                        ? 'bg-accent text-on-accent border-accent'
+                        : 'bg-surface border-hairline text-ink hover:border-accent'
+                    }"
+                  >
+                    <svg class="bookmark-ribbon-svg w-4 h-4 ${isSaved ? 'fill-current' : ''}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+                    </svg>
+                    <span>${isSaved ? 'Saved' : 'Save'}</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    data-card-btn="delete"
+                    data-id="${escapeHtml(spot.id)}"
+                    aria-label="Delete ${escapeHtml(spot.name)}"
+                    title="Delete spot"
+                    class="smooth-btn tactile-press p-1.5 rounded-xl border border-hairline bg-surface text-muted hover:text-red-600 hover:border-red-400"
+                  >
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+                    </svg>
+                  </button>
+                </div>
+
+                <span class="text-xs font-semibold text-secondary inline-flex items-center gap-1">
+                  <span>Details</span>
+                  <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        gridEl.querySelectorAll('[data-spot-card-id]').forEach(card => {
+          card.addEventListener('click', (e) => {
+            const bmBtn = e.target.closest('[data-card-btn="bookmark"]');
+            if (bmBtn) {
+              e.stopPropagation();
+              const spotId = bmBtn.dataset.id;
+              const willSave = !state.savedIds.has(spotId);
+              bmBtn.classList.remove('bookmark-cute-animate');
+              void bmBtn.offsetWidth;
+              bmBtn.classList.add('bookmark-cute-animate');
+              spawnBookmarkSparkles(bmBtn, willSave);
+              toggleBookmark(spotId);
+              return;
+            }
+
+            const delBtn = e.target.closest('[data-card-btn="delete"]');
+            if (delBtn) {
+              e.stopPropagation();
+              openDetailModal(delBtn.dataset.id, true);
+              return;
+            }
+
+            openDetailModal(card.dataset.spotCardId, false);
+          });
+        });
+      }
+
+      // ----------------------------------------------------------------------
+      // 10. Spot Detail Modal (No Local Tip; Includes Delete Confirmation Flow)
+      // ----------------------------------------------------------------------
+      function openOverlay(el) {
+        el.classList.remove('hidden');
+        requestAnimationFrame(() => el.classList.add('is-open'));
+      }
+
+      function closeOverlay(el) {
+        el.classList.remove('is-open');
+        setTimeout(() => el.classList.add('hidden'), 260);
+      }
+
+      function openDetailModal(spotId, startInDeleteConfirm = false) {
+        const spot = state.spots.find(s => s.id === spotId);
+        if (!spot) return;
+
+        state.pendingDeleteId = startInDeleteConfirm ? spotId : null;
+        const status = evaluateOpenStatus(spot);
+        const isSaved = state.savedIds.has(spot.id);
+        const copyText = `${spot.name} — ${spot.landmark} (Brgy. ${spot.barangay}, Rodriguez, Rizal)`;
+
+        const paymentsHtml = (spot.payments || ['Cash']).map(pay => `
+          <span class="smooth-btn px-3 py-1 rounded-xl bg-elevated border border-hairline font-mono text-xs font-medium text-ink">
+            ${escapeHtml(pay)}
+          </span>
+        `).join('');
+
+        const panel = document.getElementById('spotDetailPanel');
+        panel.innerHTML = `
+          <div class="p-5 sm:p-7 space-y-6">
+            <div class="flex items-start justify-between gap-4 border-b border-hairline pb-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-12 h-12 rounded-2xl bg-accentSoft border border-accent/30 flex items-center justify-center shrink-0 mt-0.5">
+                  ${getCategorySvgIcon(spot.category, 'w-6 h-6')}
+                </div>
+                <div class="space-y-1">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-xs font-semibold text-accent">${escapeHtml(spot.category)}</span>
+                    <span class="text-muted">•</span>
+                    <span class="font-mono text-xs text-muted">Brgy. ${escapeHtml(spot.barangay)}</span>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-mono ${
+                      status.isOpen ? 'bg-secondary/15 text-secondary font-semibold' : 'bg-badgeBg text-muted'
+                    }">
+                      <span class="w-1.5 h-1.5 rounded-full ${status.isOpen ? 'bg-emerald-500' : 'bg-muted/50'}"></span>
+                      ${escapeHtml(status.label)}
+                    </span>
+                    ${spot.communityAdded ? `
+                      <span class="px-2 py-0.5 rounded-lg bg-accentSoft border border-accent/35 font-mono text-[10px] font-semibold text-accent">
+                        Local Entry (Unverified)
+                      </span>
+                    ` : ''}
+                  </div>
+                  <h2 id="detailSpotTitle" class="font-serif text-xl sm:text-2xl font-bold text-ink leading-tight">
+                    ${escapeHtml(spot.name)}
+                  </h2>
+                </div>
+              </div>
+
+              <button
+                id="closeDetailModalBtn"
+                type="button"
+                class="smooth-btn tactile-press p-2 rounded-xl text-muted hover:text-ink hover:bg-elevated shrink-0"
+                aria-label="Close spot details"
+              >
+                ✕
+              </button>
+            </div>
+
+            <p class="text-sm text-muted leading-relaxed">
+              ${escapeHtml(spot.description)}
+            </p>
+
+            <!-- Landmark & Copy Directions -->
+            <div class="smooth-surface rounded-2xl border border-hairline bg-elevated/60 p-4 sm:p-5 space-y-3">
+              <div class="flex items-start gap-3">
+                <span class="w-8 h-8 rounded-xl bg-accent text-on-accent flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z" />
+                    <circle cx="12" cy="11" r="2.5" />
+                  </svg>
+                </span>
+                <div>
+                  <div class="text-[11px] font-mono uppercase tracking-wider text-accent font-semibold">
+                    Landmark &amp; Directions
+                  </div>
+                  <div class="text-xs sm:text-sm font-semibold text-ink mt-0.5">
+                    ${escapeHtml(spot.landmark)}
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-2.5 border-t border-hairline flex flex-wrap items-center justify-between gap-2">
+                <span class="text-[11px] font-mono text-muted">Brgy. ${escapeHtml(spot.barangay)}, Rodriguez, Rizal</span>
+                <button
+                  id="copyLandmarkBtn"
+                  type="button"
+                  class="smooth-btn tactile-press inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-surface border border-hairline hover:border-accent text-xs font-semibold text-ink"
+                >
+                  <span>Copy Directions / Landmark</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Hours & Payments -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div class="smooth-surface rounded-2xl border border-hairline p-4 bg-surface">
+                <div class="text-[11px] font-mono uppercase text-muted">Operating Hours</div>
+                <div class="text-sm font-semibold text-ink mt-1 font-mono">${escapeHtml(spot.hours)}</div>
+                <div class="text-xs text-muted mt-1">Price tier: <span class="font-mono font-bold text-ink">${escapeHtml(spot.priceTier)}</span></div>
+              </div>
+
+              <div class="smooth-surface rounded-2xl border border-hairline p-4 bg-surface">
+                <div class="text-[11px] font-mono uppercase text-muted mb-2">Accepted Payments</div>
+                <div class="flex flex-wrap gap-1.5">${paymentsHtml}</div>
+              </div>
+            </div>
+
+            <!-- Inline Delete Confirmation Box -->
+            <div id="detailDeleteConfirmBox" class="${state.pendingDeleteId === spot.id ? '' : 'hidden'} rounded-2xl border border-red-400/60 bg-red-500/10 p-4 flex flex-wrap items-center justify-between gap-3">
+              <div class="text-xs sm:text-sm font-medium text-ink">
+                Remove <strong>${escapeHtml(spot.name)}</strong> from your directory?
+              </div>
+              <div class="flex items-center gap-2">
+                <button id="cancelDeleteSpotBtn" type="button" class="smooth-btn tactile-press px-3 py-1.5 rounded-xl border border-hairline bg-surface text-xs font-semibold text-ink">
+                  Keep Spot
+                </button>
+                <button id="confirmDeleteSpotBtn" type="button" class="smooth-btn tactile-press px-3.5 py-1.5 rounded-xl bg-red-600 text-white text-xs font-semibold hover:bg-red-700">
+                  Yes, Delete
+                </button>
+              </div>
+            </div>
+
+            <!-- Modal Footer -->
+            <div class="pt-4 border-t border-hairline flex flex-wrap items-center justify-between gap-3">
+              <button
+                id="modalDeleteTriggerBtn"
+                type="button"
+                class="smooth-btn tactile-press inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl border border-hairline bg-surface hover:border-red-400 hover:text-red-600 text-xs sm:text-sm font-semibold text-muted"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+                </svg>
+                <span>Delete Spot</span>
+              </button>
+
+              <button
+                id="modalBookmarkBtn"
+                type="button"
+                class="smooth-btn tactile-press inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold ${
+                  isSaved
+                    ? 'bg-secondary text-on-accent hover:opacity-90'
+                    : 'bg-accent text-on-accent hover:opacity-90'
+                }"
+              >
+                <svg class="bookmark-ribbon-svg w-4 h-4 ${isSaved ? 'fill-current' : ''}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
+                </svg>
+                <span>${isSaved ? 'Saved in Bookmarks' : 'Save Bookmark'}</span>
+              </button>
+            </div>
+          </div>
+        `;
+
+        const overlay = document.getElementById('spotDetailOverlay');
+        openOverlay(overlay);
+
+        document.getElementById('closeDetailModalBtn').addEventListener('click', () => closeOverlay(overlay));
+        document.getElementById('copyLandmarkBtn').addEventListener('click', () => copyToClipboard(copyText, 'directions & landmark'));
+
+        document.getElementById('modalBookmarkBtn').addEventListener('click', (e) => {
+          const btn = e.currentTarget;
+          const willSave = !state.savedIds.has(spot.id);
+          btn.classList.remove('bookmark-cute-animate');
+          void btn.offsetWidth;
+          btn.classList.add('bookmark-cute-animate');
+          spawnBookmarkSparkles(btn, willSave);
+          toggleBookmark(spot.id);
+          openDetailModal(spot.id, state.pendingDeleteId === spot.id);
+        });
+
+        document.getElementById('modalDeleteTriggerBtn').addEventListener('click', () => {
+          openDetailModal(spot.id, true);
+        });
+
+        const cancelDel = document.getElementById('cancelDeleteSpotBtn');
+        if (cancelDel) {
+          cancelDel.addEventListener('click', () => openDetailModal(spot.id, false));
+        }
+
+        const confirmDel = document.getElementById('confirmDeleteSpotBtn');
+        if (confirmDel) {
+          confirmDel.addEventListener('click', () => deleteSpot(spot.id));
+        }
+      }
+
+      // ----------------------------------------------------------------------
+      // 11. Bookmark, Spot Deletion & Submit Guardrails
+      // ----------------------------------------------------------------------
+      function toggleBookmark(spotId) {
+        const spot = state.spots.find(s => s.id === spotId);
+        if (!spot) return;
+
+        if (state.savedIds.has(spotId)) {
+          state.savedIds.delete(spotId);
+          showToast(`Removed ${spot.name} from bookmarks`);
+        } else {
+          state.savedIds.add(spotId);
+          showToast(`Saved ${spot.name} to your local spots!`);
+        }
+        saveStateToStorage();
+        renderDiscoveryRail();
+        renderDirectoryGrid();
+      }
+
+      function deleteSpot(spotId) {
+        const target = state.spots.find(s => s.id === spotId);
+        if (!target) return;
+
+        const detailOverlay = document.getElementById('spotDetailOverlay');
+        if (!detailOverlay.classList.contains('hidden')) {
+          closeOverlay(detailOverlay);
+        }
+
+        const cardEl = document.querySelector(`[data-spot-card-id="${spotId}"]`);
+        const commitRemoval = () => {
+          if (target.communityAdded) {
+            state.spots = state.spots.filter(s => s.id !== spotId);
+          } else {
+            state.deletedDefaultIds.add(spotId);
+            state.spots = state.spots.filter(s => s.id !== spotId);
+          }
+          state.savedIds.delete(spotId);
+          state.pendingDeleteId = null;
+          saveStateToStorage();
+          renderApp();
+          showToast(`Removed "${target.name}" from directory`);
+        };
+
+        if (cardEl && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+          cardEl.classList.add('card-removing');
+          setTimeout(commitRemoval, 250);
+        } else {
+          commitRemoval();
+        }
+      }
+
+      function openSubmitModal() {
+        document.getElementById('submitGuardrailAlert').classList.add('hidden');
+        openOverlay(document.getElementById('submitSpotOverlay'));
+        setTimeout(() => document.getElementById('inputSpotName').focus(), 140);
+      }
+
+      function closeSubmitModal() {
+        closeOverlay(document.getElementById('submitSpotOverlay'));
+      }
+
+      function parseTimeToMinutes(hhmm, fallback) {
+        if (!hhmm || !/^\d{2}:\d{2}$/.test(hhmm)) return fallback;
+        const [h, m] = hhmm.split(':').map(Number);
+        return h * 60 + m;
+      }
+
+      function formatMinutesLabel(mins) {
+        const h24 = Math.floor(mins / 60) % 24;
+        const m = mins % 60;
+        const suffix = h24 >= 12 ? 'PM' : 'AM';
+        const h12 = h24 % 12 === 0 ? 12 : h24 % 12;
+        return `${h12}:${String(m).padStart(2, '0')} ${suffix}`;
+      }
+
+      function handleSpotSubmission(e) {
+        e.preventDefault();
+        const alertBox = document.getElementById('submitGuardrailAlert');
+        const name = document.getElementById('inputSpotName').value.trim();
+        const category = document.getElementById('inputSpotCategory').value;
+        const barangay = document.getElementById('inputSpotBarangay').value;
+        const landmark = document.getElementById('inputSpotLandmark').value.trim();
+        const scheduleType = document.getElementById('inputSchedulePreset').value;
+        const priceTier = document.getElementById('inputSpotPrice').value;
+        const description = document.getElementById('inputSpotDescription').value.trim();
+        const payments = Array.from(document.querySelectorAll('input[name="paymentOption"]:checked')).map(c => c.value);
+
+        if (!name || !landmark || !description) return;
+
+        // Near-duplicate check in the same barangay
+        const normName = name.toLowerCase().replace(/[^a-z0-9]/g, '');
+        const duplicate = state.spots.find(s =>
+          s.barangay.toLowerCase() === barangay.toLowerCase() &&
+          s.name.toLowerCase().replace(/[^a-z0-9]/g, '') === normName
+        );
+
+        if (duplicate) {
+          alertBox.textContent = `"${duplicate.name}" already exists in Brgy. ${barangay}. Try a distinct spot name or inspect the existing listing.`;
+          alertBox.classList.remove('hidden');
+          return;
+        }
+
+        let schedule = { type: 'range', openMin: 420, closeMin: 1260 };
+        let hoursLabel = '7:00 AM – 9:00 PM Daily';
+
+        if (scheduleType === 'always') {
+          schedule = { type: 'always' };
+          hoursLabel = 'Open 24 Hours Daily';
+        } else if (scheduleType === 'varies') {
+          schedule = { type: 'varies' };
+          hoursLabel = 'Hours Vary / Check Locally';
+        } else if (scheduleType === 'weekend') {
+          const openM = parseTimeToMinutes(document.getElementById('inputOpenTime').value, 360);
+          const closeM = parseTimeToMinutes(document.getElementById('inputCloseTime').value, 1080);
+          schedule = { type: 'weekend', openMin: openM, closeMin: closeM };
+          hoursLabel = `${formatMinutesLabel(openM)} – ${formatMinutesLabel(closeM)} (Sat–Sun)`;
+        } else {
+          const openM = parseTimeToMinutes(document.getElementById('inputOpenTime').value, 420);
+          const closeM = parseTimeToMinutes(document.getElementById('inputCloseTime').value, 1260);
+          schedule = { type: 'range', openMin: openM, closeMin: closeM };
+          hoursLabel = `${formatMinutesLabel(openM)} – ${formatMinutesLabel(closeM)} Daily`;
+        }
+
+        const newSpot = {
+          id: 'mp-local-' + Date.now(),
+          name,
+          category,
+          barangay,
+          landmark,
+          hours: hoursLabel,
+          schedule,
+          priceTier,
+          payments: payments.length > 0 ? payments : ['Cash'],
+          description,
+          tags: [category, barangay, 'Local Entry'],
+          communityAdded: true
+        };
+
+        state.spots.unshift(newSpot);
+        saveStateToStorage();
+
+        state.searchQuery = '';
+        state.selectedCategory = 'All Spots';
+        state.selectedBarangay = 'All Barangays';
+        state.onlyOpenNow = false;
+        state.onlySaved = false;
+
+        document.getElementById('submitSpotForm').reset();
+        document.getElementById('customHoursInputsRow').classList.remove('hidden');
+        closeSubmitModal();
+        renderApp();
+        showToast(`Added "${name}" as a Local Entry`);
+      }
+
+      // ----------------------------------------------------------------------
+      // 12. Settings Modal (6 Themes, Pattern Toggle, JSON Backup & Reset)
+      // ----------------------------------------------------------------------
+      function renderSettingsModal() {
+        const grid = document.getElementById('themeSelectorGrid');
+        grid.innerHTML = THEMES.map(th => {
+          const active = state.theme === th.id;
+          const dotsHtml = th.swatches.map(hex =>
+            `<span class="w-4 h-4 rounded-full border border-black/15" style="background-color:${hex};"></span>`
+          ).join('');
+
+          return `
+            <button
+              type="button"
+              data-theme-id="${th.id}"
+              class="smooth-btn tactile-press p-3 rounded-2xl border text-left space-y-2 ${
+                active
+                  ? 'border-accent bg-accentSoft ring-1 ring-accent'
+                  : 'border-hairline bg-surface hover:border-accent'
+              }"
+            >
+              <div class="flex items-center justify-between gap-1">
+                <span class="text-xs font-bold text-ink">${escapeHtml(th.name)}</span>
+                <span class="font-mono text-[10px] px-1.5 py-0.5 rounded bg-badgeBg text-badgeText">${th.mode}</span>
+              </div>
+              <div class="flex items-center gap-1.5">${dotsHtml}</div>
+            </button>
+          `;
+        }).join('');
+
+        grid.querySelectorAll('[data-theme-id]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.theme = btn.dataset.themeId;
+            applyThemeAndPatternToDocument();
+            saveStateToStorage();
+            renderSettingsModal();
+            showToast(`Theme set to ${THEMES.find(t => t.id === state.theme)?.name || state.theme}`);
+          });
+        });
+
+        const patBtn = document.getElementById('settingsPatternToggleBtn');
+        const patThumb = document.getElementById('settingsPatternThumb');
+        patBtn.setAttribute('aria-checked', String(state.patternEnabled));
+        patBtn.className = `switch-track relative inline-flex h-6 w-11 items-center rounded-full shrink-0 ${state.patternEnabled ? 'bg-accent' : 'bg-hairline'}`;
+        patThumb.className = `switch-thumb inline-block h-4 w-4 rounded-full bg-white shadow-xs ${state.patternEnabled ? 'translate-x-6' : 'translate-x-1'}`;
+
+        state.pendingConfirmReset = false;
+        renderResetConfirmArea();
+      }
+
+      function renderResetConfirmArea() {
+        const area = document.getElementById('resetConfirmArea');
+        if (!state.pendingConfirmReset) {
+          area.innerHTML = `
+            <button
+              id="triggerResetLocalBtn"
+              type="button"
+              class="smooth-btn tactile-press px-3.5 py-2 rounded-xl border border-red-400/60 text-red-600 hover:bg-red-500/10 text-xs font-semibold"
+            >
+              Reset Local Data &amp; Restore 14 Spots
+            </button>
+          `;
+          document.getElementById('triggerResetLocalBtn').addEventListener('click', () => {
+            state.pendingConfirmReset = true;
+            renderResetConfirmArea();
+          });
+        } else {
+          area.innerHTML = `
+            <span class="text-xs font-medium text-ink">Clear bookmarks &amp; restore all 14 spots?</span>
+            <button id="cancelResetLocalBtn" type="button" class="smooth-btn px-2.5 py-1.5 rounded-xl border border-hairline bg-surface text-xs font-semibold text-ink">Cancel</button>
+            <button id="confirmResetLocalBtn" type="button" class="smooth-btn px-3 py-1.5 rounded-xl bg-red-600 text-white text-xs font-semibold">Confirm Reset</button>
+          `;
+          document.getElementById('cancelResetLocalBtn').addEventListener('click', () => {
+            state.pendingConfirmReset = false;
+            renderResetConfirmArea();
+          });
+          document.getElementById('confirmResetLocalBtn').addEventListener('click', () => {
+            state.savedIds.clear();
+            state.deletedDefaultIds.clear();
+            state.spots = [...SEED_SPOTS];
+            saveStateToStorage();
+            state.pendingConfirmReset = false;
+            renderResetConfirmArea();
+            renderApp();
+            showToast('Restored all 14 spots & cleared local bookmarks');
+          });
+        }
+      }
+
+      function openSettingsModal() {
+        renderSettingsModal();
+        openOverlay(document.getElementById('settingsOverlay'));
+      }
+
+      function closeSettingsModal() {
+        closeOverlay(document.getElementById('settingsOverlay'));
+      }
+
+      function getBackupPayloadJson() {
+        return JSON.stringify({
+          version: 4,
+          savedIds: [...state.savedIds],
+          deletedDefaultIds: [...state.deletedDefaultIds],
+          customSpots: state.spots.filter(s => s.communityAdded),
+          theme: state.theme,
+          patternEnabled: state.patternEnabled
+        }, null, 2);
+      }
+
+      function resetAllFilters() {
+        state.searchQuery = '';
+        state.selectedCategory = 'All Spots';
+        state.selectedBarangay = 'All Barangays';
+        state.sortBy = 'featured';
+        state.onlyOpenNow = false;
+        state.onlySaved = false;
+        document.getElementById('sortDropdown').value = 'featured';
+        renderApp();
+      }
+
+      function renderApp() {
+        renderDiscoveryRail();
+        renderBarangayPills();
+        renderSpotlightBento();
+        renderDirectoryGrid();
+      }
+
+      // ----------------------------------------------------------------------
+      // 13. Bootstrap & Global Listeners
+      // ----------------------------------------------------------------------
+      document.addEventListener('DOMContentLoaded', () => {
+        loadStateFromStorage();
+        renderApp();
+
+        document.getElementById('sortDropdown').addEventListener('change', (e) => {
+          state.sortBy = e.target.value;
+          renderDirectoryGrid();
+        });
+
+        document.getElementById('clearAllFiltersBtn').addEventListener('click', resetAllFilters);
+        document.getElementById('emptyStateResetBtn').addEventListener('click', resetAllFilters);
+        document.getElementById('emptyStateRestoreBtn').addEventListener('click', () => {
+          state.deletedDefaultIds.clear();
+          state.spots = [...state.spots.filter(s => s.communityAdded), ...SEED_SPOTS];
+          saveStateToStorage();
+          resetAllFilters();
+          showToast('Restored default Rodriguez, Rizal spots');
+        });
+
+        document.getElementById('mobileDrawerOpenBtn').addEventListener('click', () => openOverlay(document.getElementById('mobileDrawerOverlay')));
+        document.getElementById('mobileDrawerCloseBtn').addEventListener('click', closeMobileDrawer);
+        document.getElementById('mobileHeaderSubmitBtn').addEventListener('click', openSubmitModal);
+        document.getElementById('mobileHeaderSettingsBtn').addEventListener('click', openSettingsModal);
+
+        document.getElementById('inputSchedulePreset').addEventListener('change', (e) => {
+          const val = e.target.value;
+          const showTimes = val === 'daily' || val === 'weekend';
+          document.getElementById('customHoursInputsRow').classList.toggle('hidden', !showTimes);
+        });
+
+        document.getElementById('closeSubmitSpotBtn').addEventListener('click', closeSubmitModal);
+        document.getElementById('cancelSubmitSpotBtn').addEventListener('click', closeSubmitModal);
+        document.getElementById('submitSpotForm').addEventListener('submit', handleSpotSubmission);
+
+        document.getElementById('closeSettingsBtn').addEventListener('click', closeSettingsModal);
+        document.getElementById('doneSettingsBtn').addEventListener('click', closeSettingsModal);
+        document.getElementById('settingsPatternToggleBtn').addEventListener('click', () => {
+          state.patternEnabled = !state.patternEnabled;
+          applyThemeAndPatternToDocument();
+          saveStateToStorage();
+          renderSettingsModal();
+          showToast(`Background pattern ${state.patternEnabled ? 'enabled' : 'hidden'}`);
+        });
+
+        document.getElementById('downloadJsonBtn').addEventListener('click', () => {
+          const jsonStr = getBackupPayloadJson();
+          document.getElementById('backupJsonTextarea').value = jsonStr;
+          const blob = new Blob([jsonStr], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'montalban-pulse-backup.json';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          showToast('Downloaded JSON backup');
+        });
+
+        document.getElementById('exportJsonBtn').addEventListener('click', () => {
+          const jsonStr = getBackupPayloadJson();
+          document.getElementById('backupJsonTextarea').value = jsonStr;
+          copyToClipboard(jsonStr, 'JSON backup');
+        });
+
+        document.getElementById('importJsonBtn').addEventListener('click', () => {
+          const raw = document.getElementById('backupJsonTextarea').value.trim();
+          if (!raw) {
+            showToast('Paste a JSON backup first');
+            return;
+          }
+          try {
+            const data = JSON.parse(raw);
+            if (!data || typeof data !== 'object') throw new Error('Invalid object');
+            if (Array.isArray(data.savedIds)) state.savedIds = new Set(data.savedIds);
+            if (Array.isArray(data.deletedDefaultIds)) state.deletedDefaultIds = new Set(data.deletedDefaultIds);
+            if (Array.isArray(data.customSpots)) {
+              const validCustom = data.customSpots.filter(s => s && s.id && s.name && s.barangay);
+              const activeSeed = SEED_SPOTS.filter(s => !state.deletedDefaultIds.has(s.id));
+              state.spots = [...validCustom, ...activeSeed];
+            } else {
+              rebuildSpotsList();
+            }
+            if (typeof data.theme === 'string' && THEMES.some(t => t.id === data.theme)) {
+              state.theme = data.theme;
+            }
+            if (typeof data.patternEnabled === 'boolean') {
+              state.patternEnabled = data.patternEnabled;
+            }
+            applyThemeAndPatternToDocument();
+            saveStateToStorage();
+            renderSettingsModal();
+            renderApp();
+            showToast('Restored backup data from JSON');
+          } catch (err) {
+            showToast('Invalid JSON backup format');
+          }
+        });
+
+        const overlays = [
+          document.getElementById('spotDetailOverlay'),
+          document.getElementById('submitSpotOverlay'),
+          document.getElementById('settingsOverlay'),
+          document.getElementById('mobileDrawerOverlay')
+        ];
+
+        overlays.forEach(ov => {
+          ov.addEventListener('click', (e) => {
+            if (e.target === ov) closeOverlay(ov);
+          });
+        });
+
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            overlays.forEach(ov => {
+              if (!ov.classList.contains('hidden')) closeOverlay(ov);
+            });
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
